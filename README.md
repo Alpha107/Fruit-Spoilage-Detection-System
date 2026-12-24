@@ -78,7 +78,6 @@ jupyter notebook Gui_for_Minor_project.ipynb
 | The training notebook's classes are **strawberry**, but the app's are **grape** | The notebook and the app are from different model versions |
 | Input size varies: trained at 40×40, a later cell evaluates at 35×35, the app feeds 224×224 | Sizes must match the model actually loaded |
 | The old README's F1 of 98 % can't follow from P 96.17 % and R 96.00 % (that gives ≈ 96.1 %) | F1 dropped until it's re-measured |
-| The app opens `VideoCapture(2)` | Change it to `0` for a laptop's built-in camera |
 | Surface-only vision | Internal rot can't be seen; the report suggests gas and IR sensors |
 
 ## Roadmap
